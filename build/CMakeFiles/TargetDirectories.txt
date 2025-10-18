@@ -1,0 +1,4 @@
+C:/Users/James/Desktop/SDFRenderer/build/CMakeFiles/ALL_BUILD.dir
+C:/Users/James/Desktop/SDFRenderer/build/CMakeFiles/ZERO_CHECK.dir
+C:/Users/James/Desktop/SDFRenderer/build/core/CMakeFiles/sdfx_core.dir
+C:/Users/James/Desktop/SDFRenderer/build/core/CMakeFiles/ALL_BUILD.dir

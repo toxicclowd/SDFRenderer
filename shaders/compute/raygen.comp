@@ -1,0 +1,25 @@
+#version 450
+// MVP raygen: write primary rays into a simple queue buffer (scaffold)
+layout(local_size_x = 8, local_size_y = 8, local_size_z = 1) in;
+
+layout(std430, binding = 0) buffer PathQueue {
+    vec4 rays[]; // xyz = dir, w = unused; origin is (0,0,3) for scaffold
+};
+
+layout(push_constant) uniform PC {
+    int width;
+    int height;
+    int frame_index;
+    int pad;
+} pc;
+
+void main() {
+    ivec2 pix = ivec2(gl_GlobalInvocationID.xy);
+    if (pix.x >= pc.width || pix.y >= pc.height) return;
+    int idx = pix.y * pc.width + pix.x;
+    // Simple pinhole camera looking at -Z, origin at (0,0,3)
+    vec2 ndc = (vec2(pix) + 0.5) / vec2(pc.width, pc.height) * 2.0 - 1.0;
+    ndc.y *= -1.0;
+    vec3 dir = normalize(vec3(ndc.x, ndc.y, -1.5));
+    rays[idx] = vec4(dir, 0.0);
+}

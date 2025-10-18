@@ -1,0 +1,41 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <PropertyGroup>
+    <Configuration Condition=" '$(Configuration)' == '' ">Debug</Configuration>
+    <ProjectGuid>{7BFA17D8-6E2D-4E70-BE0B-5F3E9E0C2E8A}</ProjectGuid>
+    <ProjectHome>.</ProjectHome>
+    <ProjectName>BlenderAddon</ProjectName>
+    <StartupFile>__init__.py</StartupFile>
+    <SearchPath>.</SearchPath>
+    <WorkingDirectory>.</WorkingDirectory>
+    <OutputPath>$(SolutionDir)build\$(Configuration)\$(Platform)\</OutputPath>
+    <InterpreterId>Global|PythonCore|3.11</InterpreterId>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Debug' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <PropertyGroup Condition=" '$(Configuration)' == 'Release' ">
+    <DebugSymbols>true</DebugSymbols>
+    <EnableUnmanagedDebugging>false</EnableUnmanagedDebugging>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Include="__init__.py" />
+    <Compile Include="engine.py" />
+    <Compile Include="properties.py" />
+    <Compile Include="panels.py" />
+    <Compile Include="operators.py" />
+    <Compile Include="depsgraph_sync.py" />
+    <Compile Include="aovs.py" />
+  </ItemGroup>
+  <ItemGroup>
+    <Content Include="..\CHECKLIST.md" />
+    <Content Include="..\DESIGN.md" />
+    <Content Include="..\TECHDESIGN.md" />
+  </ItemGroup>
+  <ItemGroup>
+    <InterpreterReference Include="Global|PythonCore|3.11" />
+  </ItemGroup>
+  <Import Project="$(MSBuildToolsPath)\Microsoft.Common.targets" />
+  <Import Project="$(MSBuildExtensionsPath32)\Microsoft\VisualStudio\v$(VisualStudioVersion)\Python Tools\Microsoft.PythonTools.targets" />
+</Project>

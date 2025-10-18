@@ -1,0 +1,87 @@
+<?xml version="1.0" encoding="utf-8"?>
+<Project ToolsVersion="4.0" xmlns="http://schemas.microsoft.com/developer/msbuild/2003">
+  <ItemGroup>
+    <Filter Include="Header Files">
+      <UniqueIdentifier>{6C3C5D6B-7E70-4E7E-9B38-7D2E3AA9A89D}</UniqueIdentifier>
+      <Extensions>h;hh;hpp;hxx;inl</Extensions>
+    </Filter>
+    <Filter Include="Source Files">
+      <UniqueIdentifier>{B3E2268A-1FD3-41A3-A14E-0C9B9E81B7E2}</UniqueIdentifier>
+      <Extensions>cpp;c;cc;cxx;def;odl;idl;hpj;bat;asm;asmx</Extensions>
+    </Filter>
+  </ItemGroup>
+  <ItemGroup>
+    <ClInclude Include="include\sdfx\api.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\sdfx\log.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\sdfx\utils.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\sdfx\shader_manager.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\sdfx\sdf_graph.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\sdfx\sdf_codegen.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\sdfx\viewport.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+    <ClInclude Include="include\sdfx\film.hpp">
+      <Filter>Header Files</Filter>
+    </ClInclude>
+  </ItemGroup>
+  <ItemGroup>
+    <ClCompile Include="src\api.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\log.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\utils.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\shader_manager.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\sdf_graph.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\sdf_codegen.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+    <ClCompile Include="src\viewport.cpp">
+      <Filter>Source Files</Filter>
+    </ClCompile>
+  </ItemGroup>
+  <ItemGroup>
+    <None Include="..\shaders\common\brdf.glsl" />
+    <None Include="..\shaders\common\csg.glsl" />
+    <None Include="..\shaders\common\light.glsl" />
+    <None Include="..\shaders\common\noise.glsl" />
+    <None Include="..\shaders\common\rng.glsl" />
+    <None Include="..\shaders\common\sampling.glsl" />
+    <None Include="..\shaders\common\sdf_lib.glsl" />
+    <None Include="..\shaders\common\sdf_scene_autogen.glsl" />
+    <None Include="..\shaders\common\triplanar.glsl" />
+    <None Include="..\shaders\compute\accumulate.comp" />
+    <None Include="..\shaders\compute\build_bound_grid.comp" />
+    <None Include="..\shaders\compute\denoise_atrous.comp" />
+    <None Include="..\shaders\compute\intersect_sdf.comp" />
+    <None Include="..\shaders\compute\mc_classify.comp" />
+    <None Include="..\shaders\compute\mc_generate.comp" />
+    <None Include="..\shaders\compute\mc_prefixsum.comp" />
+    <None Include="..\shaders\compute\path_compact.comp" />
+    <None Include="..\shaders\compute\raygen.comp" />
+    <None Include="..\shaders\compute\sdf_sample_grid.comp" />
+    <None Include="..\shaders\compute\shade.comp" />
+    <None Include="..\shaders\compute\shadow_march.comp" />
+    <None Include="..\shaders\compute\taa.comp" />
+    <None Include="..\shaders\compute\variance.comp" />
+  </ItemGroup>
+</Project>
